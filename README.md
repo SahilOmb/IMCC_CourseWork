@@ -133,7 +133,7 @@ IMCC_CourseWork/
 ## 🚀 How to Use
 1. Clone the repository:
    ```bash
-   git clone https://github.com
+    https://github.com/SahilOmb/IMCC_CourseWork.git
    ```
 2. Navigate into any subject folder to explore the source code and solutions.
 
