@@ -1,10 +1,17 @@
 <!--
 ![Dancing Cat](https://github.com/SahilOmb/IMCC_CourseWork/blob/main/cat-dance-happy-dance-cat.gif?raw=true)
--->
+
 <p align="center">
   <img src="https://github.com/SahilOmb/IMCC_CourseWork/blob/main/cat-dance-happy-dance-cat.gif" width="150" alt="Dancing Cat" />
 </p>
+-->
+---
 
+<p>
+  <img align="right" src="./cat-dance-happy-dance-cat.gif" width="210" alt="Dancing Cat" />
+  <h3>Thanks for visiting my repo! 👋</h3>
+  Feel free to star ⭐ the repository if you find these coursework notes helpful.
+</p>
 
 # IMCC MCA Coursework 💻📚
 
