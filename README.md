@@ -10,7 +10,6 @@
 
 ### Thanks for visiting my repo! 👋
 ### Feel free to star ⭐ the repository if you find these coursework notes helpful.
-### 💻 All Codes — Clean, Tested Programs & Assignments Ready for Reference
 ### 👋 Welcome — Explore, Learn, and Feel Free to Contribute!
 <br clear="both" />
 
