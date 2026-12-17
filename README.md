@@ -1,6 +1,6 @@
-
+<!--
 ![Dancing Cat](https://github.com/SahilOmb/IMCC_CourseWork/blob/main/cat-dance-happy-dance-cat.gif?raw=true)
-
+-->
 <p align="center">
   <img src="https://github.com/SahilOmb/IMCC_CourseWork/blob/main/cat-dance-happy-dance-cat.gif" width="150" alt="Dancing Cat" />
 </p>
