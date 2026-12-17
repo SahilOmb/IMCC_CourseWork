@@ -1,3 +1,11 @@
+
+![Dancing Cat](https://github.com/SahilOmb/IMCC_CourseWork/blob/main/cat-dance-happy-dance-cat.gif?raw=true)
+
+<p align="center">
+  <img src="https://github.com/SahilOmb/IMCC_CourseWork/blob/main/cat-dance-happy-dance-cat.gif" width="150" alt="Dancing Cat" />
+</p>
+
+
 # IMCC MCA Coursework 💻📚
 
 Welcome to my **IMCC_CourseWork** repository! This repository serves as a central archive for all the programs, lab assignments, and practice codes created during my Master of Computer Applications (MCA) journey at IMCC.
