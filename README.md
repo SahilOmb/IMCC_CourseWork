@@ -5,13 +5,15 @@
   <img src="https://github.com/SahilOmb/IMCC_CourseWork/blob/main/cat-dance-happy-dance-cat.gif" width="150" alt="Dancing Cat" />
 </p>
 -->
----
 
-<p>
-  <img align="right" src="./cat-dance-happy-dance-cat.gif" width="210" alt="Dancing Cat" />
-  <h3>Thanks for visiting my repo! 👋</h3>
-  Feel free to star ⭐ the repository if you find these coursework notes helpful.
-</p>
+<img align="right" src="./cat-dance-happy-dance-cat.gif" width="250" alt="Dancing Cat" />
+
+### Thanks for visiting my repo! 👋
+### Feel free to star ⭐ the repository if you find these coursework notes helpful.
+### 📚 SEMESTER 1 — Complete MCA Subjects & Practical Lab Work
+### 💻 All Codes — Clean, Tested Programs & Assignments Ready for Reference
+### 👋 Welcome — Explore, Learn, and Feel Free to Contribute!
+<br clear="both" />
 
 # IMCC MCA Coursework 💻📚
 
